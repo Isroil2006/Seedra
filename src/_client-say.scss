@@ -1,0 +1,133 @@
+.client-say {
+  .container {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 50px;
+    .title {
+      margin-top: 50px;
+      font-family: Lexend;
+      font-weight: 600;
+      font-size: 36px;
+      line-height: 54px;
+      letter-spacing: -5%;
+      color: #1f2533;
+      text-align: center;
+    }
+
+    .client-say-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 44px;
+
+      .custom {
+        margin-top: 40px;
+        opacity: 0.5;
+      }
+
+      .client-card {
+        min-width: 540px;
+        padding: 35px;
+        border-radius: 12px;
+        border: 1px solid #efefef;
+        align-self: flex-start;
+        box-shadow: 0px 4px 21px 0px #d1d1d140;
+
+        .client-info {
+          display: flex;
+          align-items: center;
+          gap: 24px;
+
+          .client-name {
+            .text {
+              display: block;
+              font-family: Lexend;
+              font-weight: 500;
+              font-size: 18px;
+              line-height: 25px;
+              letter-spacing: -4%;
+            }
+
+            .text-2 {
+              display: block;
+              font-family: Lexend;
+              font-weight: 400;
+              font-size: 14px;
+              line-height: 178%;
+              letter-spacing: 0%;
+            }
+          }
+        }
+
+        .star {
+          display: flex;
+          gap: 4px;
+          margin-top: 30px;
+        }
+
+        .description {
+          font-family: Lexend;
+          font-weight: 300;
+          font-size: 16px;
+          line-height: 28px;
+          letter-spacing: 0%;
+          color: #1f2533;
+          margin-top: 15px;
+        }
+      }
+    }
+
+    .client-corusel {
+      width: 115px;
+      height: 6px;
+      margin: 0 auto;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .client-say {
+    .container {
+      .title {
+        font-family: Lexend;
+        font-weight: 600;
+        font-size: 22px;
+        line-height: 34px;
+        letter-spacing: -5%;
+        text-align: start;
+      }
+
+      .client-say-box {
+        overflow-x: scroll;
+
+        .custom {
+            display: none;
+        }
+        .client-card {
+          min-width: 318px;
+          padding: 20px;
+
+          .client-info {
+            .client-img {
+              width: 40px;
+              height: 40px;
+            }
+
+            .description {
+              font-family: Lexend;
+              font-weight: 300;
+              font-size: 14px;
+              line-height: 28px;
+              letter-spacing: 0%;
+            }
+          }
+        }
+      }
+
+      .client-corusel {
+        margin-top: 20px;
+      }
+    }
+  }
+}

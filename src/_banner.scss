@@ -1,0 +1,29 @@
+.banner {
+  .container {
+    border-top: 3px solid #efefef;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .site-add {
+      width: max-content;
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .banner-text {
+      font-family: Lexend;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 178%;
+      letter-spacing: 0%;
+      color: #70737c;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .banner {
+  }
+}

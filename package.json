@@ -1,0 +1,7 @@
+{
+  "name": "lesson-27",
+  
+  "scripts": {
+    "dev": "bun run sass --watch ./src/_index.scss:./dist/main.css"
+  }
+}

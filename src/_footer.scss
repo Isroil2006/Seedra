@@ -1,0 +1,129 @@
+.footer {
+  padding: 40px 0;
+
+  .container {
+    .footer-box {
+      display: flex;
+      align-items: center;
+      gap: 75px;
+      .left {
+        display: flex;
+        align-items: center;
+        width: 415px;
+        justify-content: space-between;
+
+        .link {
+          font-family: Lexend;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 178%;
+          letter-spacing: 0%;
+          color: #70737c;
+          text-decoration: none;
+          transition: all 0.3s ease;
+        }
+
+        .link:hover {
+          color: #359740;
+        }
+      }
+
+      .right {
+        display: flex;
+        align-items: center;
+        width: 282px;
+        justify-content: space-between;
+
+        .link {
+          font-family: Lexend;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 178%;
+          letter-spacing: 0%;
+          color: #70737c;
+          text-decoration: none;
+          transition: all 0.3s ease;
+        }
+
+        .link:hover {
+          color: #359740;
+        }
+      }
+    }
+
+    .mobile-footer {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .footer {
+    .container {
+      .footer-box {
+        display: none;
+      }
+      .mobile-footer {
+        display: block;
+        display: flex;
+        flex-direction: column;
+
+        .site-logo {
+          width: 125px;
+          height: 27px;
+          align-self: center;
+          margin-top: 36px;
+          margin-bottom: 34px;
+        }
+
+        .link-box {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+
+          .left {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            .link {
+              font-family: Lexend;
+              font-weight: 400;
+              font-size: 16px;
+              line-height: 178%;
+              letter-spacing: 0%;
+              color: #70737c;
+              text-decoration: none;
+              transition: all 0.3s ease;
+            }
+
+            .link:hover {
+              color: #359740;
+            }
+          }
+
+          .right {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            .link {
+              font-family: Lexend;
+              font-weight: 400;
+              font-size: 16px;
+              line-height: 178%;
+              letter-spacing: 0%;
+              color: #70737c;
+              text-decoration: none;
+              transition: all 0.3s ease;
+            }
+
+            .link:hover {
+              color: #359740;
+            }
+          }
+        }
+      }
+    }
+  }
+}

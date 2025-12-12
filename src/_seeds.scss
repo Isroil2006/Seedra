@@ -1,0 +1,64 @@
+.seeds {
+  margin-top: 16px;
+
+  .container {
+    height: 104px;
+    padding-top: 23px;
+    background-color: #fbf5b9;
+    background-image: url(../images/seeds-bg-1.svg),
+      url(../images/seeds-bg-2.svg);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    border-radius: 12px;
+
+    .title {
+      font-family: Lexend;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 31.5px;
+      letter-spacing: -2%;
+      color: #1f2533;
+      text-align: center;
+    }
+
+    .text {
+      font-family: Lexend;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 178%;
+      letter-spacing: -3.5%;
+      color: #70737c;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .seeds {
+    .container {
+      height: 178px;
+      background-image: unset;
+      background-image: url(../images/seeds-bg-mobile.svg);
+      background-repeat: no-repeat;
+      background-position: left bottom;
+      .title {
+        font-family: Lexend;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 31.5px;
+        letter-spacing: -2%;
+      }
+
+      .text {
+        width: 282px;
+        margin: 0 auto;
+        font-family: Lexend;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 178%;
+        letter-spacing: -3.5%;
+        text-align: center;
+      }
+    }
+  }
+}
